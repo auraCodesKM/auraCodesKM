@@ -19,6 +19,18 @@ I'm especially interested in what happens after the demo works: messy data, unre
 [Portfolio](https://kavinthakur.vercel.app) · [LinkedIn](https://linkedin.com/in/kavin070810) · [LeetCode](https://leetcode.com/u/auraCodes/) · [Kaggle](https://www.kaggle.com/kavinthakurkm) · [Hugging Face](https://huggingface.co/auraCodes) · [Email](mailto:kavinthakur@gmail.com)
 
 ---
+## Open source
+
+Some of my favourite engineering lessons have come from reading code written by people much smarter than me, understanding why things work the way they do, and finding something worth fixing.
+
+- **Jaeger:** [#9811](https://github.com/jaegertracing/jaeger/pull/9811) — Fixed Badger storage configuration validation to reject non-positive TTL and intervals (merged).
+- **Kubeflow Trainer:** [#4166](https://github.com/kubeflow/trainer/pull/4166) — E2E test verifying MPI ranks run on both nodes (merged).
+- **Kubeflow Trainer:** [#4199](https://github.com/kubeflow/trainer/pull/4199) — Volcano gang-scheduling documentation fix (merged).
+- **Kubeflow Trainer:** [#4211](https://github.com/kubeflow/trainer/pull/4211) — Fixed MPI runtime node-count handling (open).
+
+<!-- Add once PR number and status are confirmed:
+- **Volcano:** [#NNNN](https://github.com/volcano-sh/volcano/pull/NNNN) — performance fix, 18 ms → 0.72 ms in benchmark.
+-->
 
 ## Projects
 
@@ -77,18 +89,6 @@ I've never liked codebase summaries that confidently describe files that don't e
 
 ---
 
-## Open source
-
-Some of my favourite engineering lessons have come from reading code written by people much smarter than me, understanding why things work the way they do, and finding something worth fixing.
-
-- **Jaeger:** [#9811](https://github.com/jaegertracing/jaeger/pull/9811) — Fixed Badger storage configuration validation to reject non-positive TTL and intervals (merged).
-- **Kubeflow Trainer:** [#4166](https://github.com/kubeflow/trainer/pull/4166) — E2E test verifying MPI ranks run on both nodes (merged).
-- **Kubeflow Trainer:** [#4199](https://github.com/kubeflow/trainer/pull/4199) — Volcano gang-scheduling documentation fix (merged).
-- **Kubeflow Trainer:** [#4211](https://github.com/kubeflow/trainer/pull/4211) — Fixed MPI runtime node-count handling (open).
-
-<!-- Add once PR number and status are confirmed:
-- **Volcano:** [#NNNN](https://github.com/volcano-sh/volcano/pull/NNNN) — performance fix, 18 ms → 0.72 ms in benchmark.
--->
 
 ---
 
